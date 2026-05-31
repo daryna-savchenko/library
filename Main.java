@@ -4,20 +4,16 @@ class Book{
     private String m_author;
     private boolean m_isBorrowed;
     
-
-    // constructor(s):
     Book(String title, String author, boolean isBorrowed){
         m_title = title;
         m_author = author;
         this.m_isBorrowed = isBorrowed;
     }
-    
-    // setters and getters
+
     public void setIsBorrowed(boolean bor){ 
         m_isBorrowed = bor;
     }
 
-    
     public boolean getIsBorrowed(){
         return m_isBorrowed;
     }
@@ -82,7 +78,6 @@ class Library {
        return null;
     }
     
-    // !
     public void printAvailableBooks(){
         System.out.println("Available books: ");
         for(int i = 0; i < arr.length; i++){
@@ -122,8 +117,7 @@ class Library {
         int count = 0;
         for(int i = 0; i < size; i++){
             Book book = arr[i];
-            // if(book != null && book.getAuthor().equalsIgnoreCase(author))
-            if(book != null && book.getAuthor() == isAuthor ){
+            if(book != null && book.getAuthor().equalsIgnoreCase(isAuthor) ){
                 count +=1 ;
             }
         }
